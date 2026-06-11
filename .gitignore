@@ -1,0 +1,10 @@
+bin/
+obj/
+*.user
+*.suo
+*.userprefs
+*.DS_Store
+.vscode/
+*.log
+*.tmp
+*.tmp.*
